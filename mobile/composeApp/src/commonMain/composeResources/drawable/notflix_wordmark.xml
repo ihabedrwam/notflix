@@ -1,33 +1,66 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Xalflix identity: upright letters, same grid and colour as the Notflix mark. -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="88.6dp" android:height="24dp"
-    android:viewportWidth="738" android:viewportHeight="200">
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="24dp"
+    android:viewportWidth="800"
+    android:viewportHeight="200">
+
     <!-- X -->
     <group android:translateX="0">
-        <path android:fillColor="#E50914" android:fillType="nonZero" android:pathData="M0,0h36l28,70l28,-70h36l-42,100l42,100h-36l-28,-70l-28,70h-36l42,-100Z"/>
+        <path
+            android:fillColor="#E50914"
+            android:fillType="nonZero"
+            android:pathData="M0,0h36l28,70l28,-70h36l-42,100l42,100h-36l-28,-70l-28,70h-36l42,-100Z"/>
     </group>
+
     <!-- A -->
     <group android:translateX="130">
-        <path android:fillColor="#E50914" android:fillType="evenOdd" android:pathData="M30,0h44l40,200h-36l-7,-36h-34l-7,36h-36ZM60,132h22l-11,-62Z"/>
+        <path
+            android:fillColor="#E50914"
+            android:fillType="evenOdd"
+            android:pathData="M30,0h44l40,200h-36l-7,-36h-34l-7,36h-36ZM60,132h22l-11,-62Z"/>
     </group>
+
     <!-- L -->
     <group android:translateX="250">
-        <path android:fillColor="#E50914" android:fillType="nonZero" android:pathData="M0,0h34v166h62v34h-96Z"/>
+        <path
+            android:fillColor="#E50914"
+            android:fillType="nonZero"
+            android:pathData="M0,0h34v166h62v34h-96Z"/>
     </group>
+
     <!-- F -->
     <group android:translateX="370">
-        <path android:fillColor="#E50914" android:fillType="nonZero" android:pathData="M0,0h104v34h-70v52h64v34h-64v80h-34Z"/>
+        <path
+            android:fillColor="#E50914"
+            android:fillType="nonZero"
+            android:pathData="M0,0h104v34h-70v52h64v34h-64v80h-34Z"/>
     </group>
+
     <!-- L -->
     <group android:translateX="494">
-        <path android:fillColor="#E50914" android:fillType="nonZero" android:pathData="M0,0h34v166h62v34h-96Z"/>
+        <path
+            android:fillColor="#E50914"
+            android:fillType="nonZero"
+            android:pathData="M0,0h34v166h62v34h-96Z"/>
     </group>
+
     <!-- I -->
     <group android:translateX="614">
-        <path android:fillColor="#E50914" android:fillType="nonZero" android:pathData="M0,0h34v200h-34Z"/>
+        <path
+            android:fillColor="#E50914"
+            android:fillType="nonZero"
+            android:pathData="M0,0h34v200h-34Z"/>
     </group>
+
     <!-- X -->
     <group android:translateX="664">
-        <path android:fillColor="#E50914" android:fillType="nonZero" android:pathData="M0,0h36l28,70l28,-70h36l-42,100l42,100h-36l-28,-70l-28,70h-36l42,-100Z"/>
+        <path
+            android:fillColor="#E50914"
+            android:fillType="nonZero"
+            android:pathData="M0,0h36l28,70l28,-70h36l-42,100l42,100h-36l-28,-70l-28,70h-36l42,-100Z"/>
     </group>
+
 </vector>
