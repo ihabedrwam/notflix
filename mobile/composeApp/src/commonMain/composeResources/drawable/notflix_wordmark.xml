@@ -1,6 +1,6 @@
 
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Xalflix identity: concept D, adapted geometry -->
+<!-- Xalflix identity: custom X and A, original remaining letters. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="88.6dp"
     android:height="24dp"
@@ -12,18 +12,18 @@
         <path
             android:fillColor="#E50914"
             android:fillType="nonZero"
-            android:pathData="M0,0H34L112,200H78ZM78,0H112L34,200H0Z"/>
+            android:pathData="M0,0L38,0L112,200L74,200ZM74,0L112,0L38,200L0,200Z"/>
     </group>
 
     <!-- A -->
     <group android:translateX="128">
         <path
             android:fillColor="#E50914"
-            android:fillType="nonZero"
-            android:pathData="M0,200L35,0H77L112,200H78L68,144H44L34,200ZM50,110H62L56,72Z"/>
+            android:fillType="evenOdd"
+            android:pathData="M35,0H65L100,200H72L63,160H37L28,200H0ZM43,130H57L50,80Z"/>
     </group>
 
-    <!-- T: original -->
+    <!-- T -->
     <group android:translateX="244">
         <path
             android:fillColor="#E50914"
@@ -31,7 +31,7 @@
             android:pathData="M0,0h104v34h-104ZM35.0,0h34v200h-34Z"/>
     </group>
 
-    <!-- F: original -->
+    <!-- F -->
     <group android:translateX="364">
         <path
             android:fillColor="#E50914"
@@ -39,7 +39,7 @@
             android:pathData="M0,0h34v200h-34ZM0,0h92v34h-92ZM0,86h78v32h-78Z"/>
     </group>
 
-    <!-- L: original -->
+    <!-- L -->
     <group android:translateX="472">
         <path
             android:fillColor="#E50914"
@@ -47,7 +47,7 @@
             android:pathData="M0,0h34v200h-34ZM0,166h88v34h-88Z"/>
     </group>
 
-    <!-- I: original -->
+    <!-- I -->
     <group android:translateX="576">
         <path
             android:fillColor="#E50914"
@@ -55,7 +55,7 @@
             android:pathData="M0,0h34v200h-34Z"/>
     </group>
 
-    <!-- X: original -->
+    <!-- X -->
     <group android:translateX="626">
         <path
             android:fillColor="#E50914"
